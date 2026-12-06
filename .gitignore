@@ -25,3 +25,6 @@ Thumbs.db
 # Datos sensibles o pesados (ajustar según necesidad)
 *.tmp
 *.log
+
+# PDFs de bibliografia: no redistribuibles
+docs/bibliografia/**/*.pdf
