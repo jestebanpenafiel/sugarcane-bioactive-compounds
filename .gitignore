@@ -28,3 +28,6 @@ Thumbs.db
 
 # PDFs de bibliografia: no redistribuibles
 docs/bibliografia/**/*.pdf
+
+# Modelos entrenados: regenerables
+models/*.pkl
